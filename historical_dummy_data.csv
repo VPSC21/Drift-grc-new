@@ -1,0 +1,501 @@
+table,number,name,state,description,owner,active,score_or_priority
+sn_compliance_control,CTRL1000,Sample sn_compliance_control Record 0,monitor,Control Description 0,user_19,True,2
+sn_grc_issue,IPT1001,Sample sn_grc_issue Record 1,review,Issue Description 1,user_30,False,4
+sn_grc_issue,IPT1002,Sample sn_grc_issue Record 2,in_progress,Issue Description 2,user_28,True,4
+sn_grc_issue,IPT1003,Sample sn_grc_issue Record 3,review,Issue Description 3,user_16,True,5
+sn_compliance_policy_exception,PER1004,Sample sn_compliance_policy_exception Record 4,in_progress,Policy Exception Description 4,user_47,True,5
+sn_compliance_policy_exception,PER1005,Sample sn_compliance_policy_exception Record 5,published,Policy Exception Description 5,user_42,True,3
+sn_compliance_control,CTRL1006,Sample sn_compliance_control Record 6,in_progress,Control Description 6,user_3,False,14
+sn_compliance_control,CTRL1007,Sample sn_compliance_control Record 7,review,Control Description 7,user_43,True,11
+sn_compliance_control,CTRL1008,Sample sn_compliance_control Record 8,open,Control Description 8,user_3,False,17
+sn_compliance_control,CTRL1009,Sample sn_compliance_control Record 9,monitor,Control Description 9,user_21,True,17
+sn_grc_issue,IPT1010,Sample sn_grc_issue Record 10,review,Issue Description 10,user_5,False,1
+sn_compliance_control,CTRL1011,Sample sn_compliance_control Record 11,open,Control Description 11,user_25,False,3
+sn_grc_issue,IPT1012,Sample sn_grc_issue Record 12,review,Issue Description 12,user_18,False,2
+sn_compliance_policy,POL1013,Sample sn_compliance_policy Record 13,open,Default Policy Description 13,user_19,False,83
+sn_compliance_policy_exception,PER1014,Sample sn_compliance_policy_exception Record 14,monitor,Policy Exception Description 14,user_4,True,3
+sn_compliance_policy,POL1015,Sample sn_compliance_policy Record 15,open,Default Policy Description 15,user_50,True,72
+sn_compliance_policy_exception,PER1016,Sample sn_compliance_policy_exception Record 16,open,Policy Exception Description 16,user_14,False,2
+sn_grc_issue,IPT1017,Sample sn_grc_issue Record 17,open,Issue Description 17,user_35,True,1
+sn_compliance_control,CTRL1018,Sample sn_compliance_control Record 18,in_progress,Control Description 18,user_35,False,4
+sn_compliance_control,CTRL1019,Sample sn_compliance_control Record 19,open,Control Description 19,user_29,True,13
+sn_grc_issue,IPT1020,Sample sn_grc_issue Record 20,monitor,Issue Description 20,user_39,True,5
+sn_compliance_policy,POL1021,Sample sn_compliance_policy Record 21,open,Default Policy Description 21,user_22,True,82
+sn_grc_issue,IPT1022,Sample sn_grc_issue Record 22,open,Issue Description 22,user_33,False,3
+sn_compliance_policy,POL1023,Sample sn_compliance_policy Record 23,review,Default Policy Description 23,user_37,True,99
+sn_compliance_control,CTRL1024,Sample sn_compliance_control Record 24,published,Control Description 24,user_9,False,9
+sn_compliance_policy_exception,PER1025,Sample sn_compliance_policy_exception Record 25,monitor,Policy Exception Description 25,user_42,True,5
+sn_compliance_policy,POL1026,Sample sn_compliance_policy Record 26,in_progress,Default Policy Description 26,user_1,False,86
+sn_compliance_policy,POL1027,Sample sn_compliance_policy Record 27,in_progress,Default Policy Description 27,user_46,False,100
+sn_compliance_policy,POL1028,Sample sn_compliance_policy Record 28,monitor,Default Policy Description 28,user_35,False,66
+sn_compliance_control,CTRL1029,Sample sn_compliance_control Record 29,review,Control Description 29,user_2,True,20
+sn_compliance_control,CTRL1030,Sample sn_compliance_control Record 30,monitor,Control Description 30,user_20,True,2
+sn_compliance_policy,POL1031,Sample sn_compliance_policy Record 31,monitor,Default Policy Description 31,user_36,True,75
+sn_compliance_control,CTRL1032,Sample sn_compliance_control Record 32,monitor,Control Description 32,user_33,False,17
+sn_compliance_policy_exception,PER1033,Sample sn_compliance_policy_exception Record 33,review,Policy Exception Description 33,user_43,False,3
+sn_compliance_control,CTRL1034,Sample sn_compliance_control Record 34,open,Control Description 34,user_6,True,3
+sn_grc_issue,IPT1035,Sample sn_grc_issue Record 35,open,Issue Description 35,user_47,False,1
+sn_compliance_policy_exception,PER1036,Sample sn_compliance_policy_exception Record 36,published,Policy Exception Description 36,user_4,False,5
+sn_compliance_policy,POL1037,Sample sn_compliance_policy Record 37,monitor,Default Policy Description 37,user_27,False,65
+sn_grc_issue,IPT1038,Sample sn_grc_issue Record 38,in_progress,Issue Description 38,user_21,False,4
+sn_compliance_policy,POL1039,Sample sn_compliance_policy Record 39,open,Default Policy Description 39,user_38,False,78
+sn_grc_issue,IPT1040,Sample sn_grc_issue Record 40,in_progress,Issue Description 40,user_42,True,3
+sn_grc_issue,IPT1041,Sample sn_grc_issue Record 41,open,Issue Description 41,user_40,False,5
+sn_compliance_control,CTRL1042,Sample sn_compliance_control Record 42,monitor,Control Description 42,user_26,False,5
+sn_compliance_control,CTRL1043,Sample sn_compliance_control Record 43,in_progress,Control Description 43,user_24,False,15
+sn_grc_issue,IPT1044,Sample sn_grc_issue Record 44,open,Issue Description 44,user_49,False,5
+sn_grc_issue,IPT1045,Sample sn_grc_issue Record 45,open,Issue Description 45,user_41,False,3
+sn_compliance_control,CTRL1046,Sample sn_compliance_control Record 46,review,Control Description 46,user_2,True,19
+sn_grc_issue,IPT1047,Sample sn_grc_issue Record 47,in_progress,Issue Description 47,user_23,False,3
+sn_compliance_policy,POL1048,Sample sn_compliance_policy Record 48,in_progress,Default Policy Description 48,user_18,True,72
+sn_grc_issue,IPT1049,Sample sn_grc_issue Record 49,in_progress,Issue Description 49,user_30,True,5
+sn_compliance_policy_exception,PER1050,Sample sn_compliance_policy_exception Record 50,published,Policy Exception Description 50,user_9,False,3
+sn_compliance_control,CTRL1051,Sample sn_compliance_control Record 51,open,Control Description 51,user_11,False,12
+sn_compliance_control,CTRL1052,Sample sn_compliance_control Record 52,monitor,Control Description 52,user_23,False,18
+sn_compliance_control,CTRL1053,Sample sn_compliance_control Record 53,review,Control Description 53,user_25,False,13
+sn_compliance_policy,POL1054,Sample sn_compliance_policy Record 54,in_progress,Default Policy Description 54,user_15,False,74
+sn_compliance_policy_exception,PER1055,Sample sn_compliance_policy_exception Record 55,monitor,Policy Exception Description 55,user_37,False,2
+sn_compliance_control,CTRL1056,Sample sn_compliance_control Record 56,open,Control Description 56,user_43,False,8
+sn_compliance_control,CTRL1057,Sample sn_compliance_control Record 57,in_progress,Control Description 57,user_7,True,11
+sn_compliance_policy,POL1058,Sample sn_compliance_policy Record 58,open,Default Policy Description 58,user_6,False,70
+sn_compliance_policy_exception,PER1059,Sample sn_compliance_policy_exception Record 59,open,Policy Exception Description 59,user_44,True,5
+sn_grc_issue,IPT1060,Sample sn_grc_issue Record 60,open,Issue Description 60,user_39,False,5
+sn_compliance_policy,POL1061,Sample sn_compliance_policy Record 61,published,Default Policy Description 61,user_48,True,92
+sn_compliance_policy_exception,PER1062,Sample sn_compliance_policy_exception Record 62,monitor,Policy Exception Description 62,user_50,False,1
+sn_compliance_control,CTRL1063,Sample sn_compliance_control Record 63,review,Control Description 63,user_9,False,1
+sn_compliance_policy,POL1064,Sample sn_compliance_policy Record 64,open,Default Policy Description 64,user_12,True,67
+sn_compliance_policy,POL1065,Sample sn_compliance_policy Record 65,monitor,Default Policy Description 65,user_43,True,99
+sn_compliance_control,CTRL1066,Sample sn_compliance_control Record 66,published,Control Description 66,user_16,False,4
+sn_compliance_policy_exception,PER1067,Sample sn_compliance_policy_exception Record 67,in_progress,Policy Exception Description 67,user_40,False,1
+sn_compliance_policy,POL1068,Sample sn_compliance_policy Record 68,published,Default Policy Description 68,user_22,False,70
+sn_grc_issue,IPT1069,Sample sn_grc_issue Record 69,open,Issue Description 69,user_6,True,1
+sn_grc_issue,IPT1070,Sample sn_grc_issue Record 70,monitor,Issue Description 70,user_48,False,3
+sn_compliance_policy,POL1071,Sample sn_compliance_policy Record 71,in_progress,Default Policy Description 71,user_13,False,64
+sn_grc_issue,IPT1072,Sample sn_grc_issue Record 72,in_progress,Issue Description 72,user_40,False,4
+sn_compliance_policy,POL1073,Sample sn_compliance_policy Record 73,published,Default Policy Description 73,user_24,False,98
+sn_compliance_policy_exception,PER1074,Sample sn_compliance_policy_exception Record 74,published,Policy Exception Description 74,user_3,True,4
+sn_compliance_policy,POL1075,Sample sn_compliance_policy Record 75,open,Default Policy Description 75,user_14,True,82
+sn_grc_issue,IPT1076,Sample sn_grc_issue Record 76,monitor,Issue Description 76,user_20,False,1
+sn_compliance_control,CTRL1077,Sample sn_compliance_control Record 77,monitor,Control Description 77,user_11,False,1
+sn_compliance_policy_exception,PER1078,Sample sn_compliance_policy_exception Record 78,published,Policy Exception Description 78,user_8,False,5
+sn_grc_issue,IPT1079,Sample sn_grc_issue Record 79,published,Issue Description 79,user_26,False,4
+sn_compliance_control,CTRL1080,Sample sn_compliance_control Record 80,in_progress,Control Description 80,user_38,True,12
+sn_compliance_policy,POL1081,Sample sn_compliance_policy Record 81,review,Default Policy Description 81,user_42,False,71
+sn_compliance_control,CTRL1082,Sample sn_compliance_control Record 82,monitor,Control Description 82,user_49,False,20
+sn_compliance_control,CTRL1083,Sample sn_compliance_control Record 83,review,Control Description 83,user_34,True,9
+sn_compliance_policy,POL1084,Sample sn_compliance_policy Record 84,in_progress,Default Policy Description 84,user_10,True,64
+sn_compliance_control,CTRL1085,Sample sn_compliance_control Record 85,monitor,Control Description 85,user_44,True,17
+sn_compliance_policy,POL1086,Sample sn_compliance_policy Record 86,review,Default Policy Description 86,user_6,True,89
+sn_compliance_policy_exception,PER1087,Sample sn_compliance_policy_exception Record 87,in_progress,Policy Exception Description 87,user_47,False,2
+sn_compliance_policy_exception,PER1088,Sample sn_compliance_policy_exception Record 88,in_progress,Policy Exception Description 88,user_25,True,5
+sn_compliance_control,CTRL1089,Sample sn_compliance_control Record 89,published,Control Description 89,user_32,False,16
+sn_compliance_policy_exception,PER1090,Sample sn_compliance_policy_exception Record 90,review,Policy Exception Description 90,user_20,True,2
+sn_grc_issue,IPT1091,Sample sn_grc_issue Record 91,in_progress,Issue Description 91,user_10,False,3
+sn_compliance_policy_exception,PER1092,Sample sn_compliance_policy_exception Record 92,monitor,Policy Exception Description 92,user_32,False,2
+sn_compliance_control,CTRL1093,Sample sn_compliance_control Record 93,review,Control Description 93,user_2,False,8
+sn_compliance_policy_exception,PER1094,Sample sn_compliance_policy_exception Record 94,in_progress,Policy Exception Description 94,user_24,False,4
+sn_compliance_control,CTRL1095,Sample sn_compliance_control Record 95,published,Control Description 95,user_13,False,2
+sn_grc_issue,IPT1096,Sample sn_grc_issue Record 96,published,Issue Description 96,user_13,False,5
+sn_compliance_control,CTRL1097,Sample sn_compliance_control Record 97,monitor,Control Description 97,user_30,False,18
+sn_grc_issue,IPT1098,Sample sn_grc_issue Record 98,monitor,Issue Description 98,user_5,True,4
+sn_compliance_control,CTRL1099,Sample sn_compliance_control Record 99,in_progress,Control Description 99,user_24,True,3
+sn_compliance_policy,POL1100,Sample sn_compliance_policy Record 100,published,Default Policy Description 100,user_49,True,80
+sn_compliance_control,CTRL1101,Sample sn_compliance_control Record 101,in_progress,Control Description 101,user_29,True,20
+sn_grc_issue,IPT1102,Sample sn_grc_issue Record 102,open,Issue Description 102,user_25,True,3
+sn_compliance_control,CTRL1103,Sample sn_compliance_control Record 103,published,Control Description 103,user_11,True,6
+sn_compliance_policy,POL1104,Sample sn_compliance_policy Record 104,monitor,Default Policy Description 104,user_46,False,95
+sn_compliance_policy,POL1105,Sample sn_compliance_policy Record 105,in_progress,Default Policy Description 105,user_1,False,81
+sn_compliance_policy,POL1106,Sample sn_compliance_policy Record 106,published,Default Policy Description 106,user_26,False,84
+sn_compliance_control,CTRL1107,Sample sn_compliance_control Record 107,review,Control Description 107,user_37,True,18
+sn_grc_issue,IPT1108,Sample sn_grc_issue Record 108,published,Issue Description 108,user_49,False,2
+sn_compliance_control,CTRL1109,Sample sn_compliance_control Record 109,review,Control Description 109,user_32,False,3
+sn_compliance_policy,POL1110,Sample sn_compliance_policy Record 110,review,Default Policy Description 110,user_39,False,94
+sn_compliance_policy,POL1111,Sample sn_compliance_policy Record 111,review,Default Policy Description 111,user_28,True,63
+sn_compliance_control,CTRL1112,Sample sn_compliance_control Record 112,open,Control Description 112,user_43,False,10
+sn_grc_issue,IPT1113,Sample sn_grc_issue Record 113,monitor,Issue Description 113,user_22,True,1
+sn_compliance_control,CTRL1114,Sample sn_compliance_control Record 114,monitor,Control Description 114,user_40,False,2
+sn_compliance_policy,POL1115,Sample sn_compliance_policy Record 115,open,Default Policy Description 115,user_1,True,76
+sn_grc_issue,IPT1116,Sample sn_grc_issue Record 116,in_progress,Issue Description 116,user_22,False,1
+sn_compliance_policy,POL1117,Sample sn_compliance_policy Record 117,monitor,Default Policy Description 117,user_16,False,74
+sn_compliance_policy,POL1118,Sample sn_compliance_policy Record 118,published,Default Policy Description 118,user_32,False,83
+sn_grc_issue,IPT1119,Sample sn_grc_issue Record 119,review,Issue Description 119,user_9,True,2
+sn_compliance_control,CTRL1120,Sample sn_compliance_control Record 120,monitor,Control Description 120,user_34,True,9
+sn_compliance_control,CTRL1121,Sample sn_compliance_control Record 121,monitor,Control Description 121,user_17,False,17
+sn_compliance_policy,POL1122,Sample sn_compliance_policy Record 122,monitor,Default Policy Description 122,user_45,False,71
+sn_grc_issue,IPT1123,Sample sn_grc_issue Record 123,monitor,Issue Description 123,user_31,True,5
+sn_grc_issue,IPT1124,Sample sn_grc_issue Record 124,monitor,Issue Description 124,user_6,True,4
+sn_compliance_control,CTRL1125,Sample sn_compliance_control Record 125,published,Control Description 125,user_43,True,14
+sn_compliance_control,CTRL1126,Sample sn_compliance_control Record 126,monitor,Control Description 126,user_2,False,6
+sn_compliance_control,CTRL1127,Sample sn_compliance_control Record 127,in_progress,Control Description 127,user_17,True,10
+sn_compliance_policy_exception,PER1128,Sample sn_compliance_policy_exception Record 128,open,Policy Exception Description 128,user_32,False,5
+sn_grc_issue,IPT1129,Sample sn_grc_issue Record 129,published,Issue Description 129,user_13,True,1
+sn_compliance_policy_exception,PER1130,Sample sn_compliance_policy_exception Record 130,monitor,Policy Exception Description 130,user_16,True,5
+sn_compliance_policy_exception,PER1131,Sample sn_compliance_policy_exception Record 131,open,Policy Exception Description 131,user_36,False,3
+sn_compliance_control,CTRL1132,Sample sn_compliance_control Record 132,in_progress,Control Description 132,user_50,False,7
+sn_grc_issue,IPT1133,Sample sn_grc_issue Record 133,open,Issue Description 133,user_18,True,5
+sn_compliance_control,CTRL1134,Sample sn_compliance_control Record 134,in_progress,Control Description 134,user_24,True,9
+sn_compliance_policy_exception,PER1135,Sample sn_compliance_policy_exception Record 135,published,Policy Exception Description 135,user_3,True,2
+sn_compliance_policy_exception,PER1136,Sample sn_compliance_policy_exception Record 136,in_progress,Policy Exception Description 136,user_31,False,1
+sn_compliance_control,CTRL1137,Sample sn_compliance_control Record 137,review,Control Description 137,user_9,True,11
+sn_compliance_policy_exception,PER1138,Sample sn_compliance_policy_exception Record 138,open,Policy Exception Description 138,user_33,False,5
+sn_compliance_control,CTRL1139,Sample sn_compliance_control Record 139,review,Control Description 139,user_9,True,12
+sn_compliance_policy_exception,PER1140,Sample sn_compliance_policy_exception Record 140,open,Policy Exception Description 140,user_34,False,3
+sn_compliance_policy,POL1141,Sample sn_compliance_policy Record 141,monitor,Default Policy Description 141,user_2,True,99
+sn_compliance_control,CTRL1142,Sample sn_compliance_control Record 142,review,Control Description 142,user_26,True,20
+sn_compliance_control,CTRL1143,Sample sn_compliance_control Record 143,monitor,Control Description 143,user_3,True,11
+sn_grc_issue,IPT1144,Sample sn_grc_issue Record 144,open,Issue Description 144,user_30,False,4
+sn_grc_issue,IPT1145,Sample sn_grc_issue Record 145,open,Issue Description 145,user_43,False,1
+sn_compliance_control,CTRL1146,Sample sn_compliance_control Record 146,monitor,Control Description 146,user_15,False,13
+sn_compliance_policy,POL1147,Sample sn_compliance_policy Record 147,monitor,Default Policy Description 147,user_8,True,71
+sn_compliance_policy_exception,PER1148,Sample sn_compliance_policy_exception Record 148,monitor,Policy Exception Description 148,user_26,True,1
+sn_grc_issue,IPT1149,Sample sn_grc_issue Record 149,in_progress,Issue Description 149,user_38,False,4
+sn_grc_issue,IPT1150,Sample sn_grc_issue Record 150,open,Issue Description 150,user_35,True,5
+sn_compliance_policy,POL1151,Sample sn_compliance_policy Record 151,open,Default Policy Description 151,user_35,True,81
+sn_compliance_policy,POL1152,Sample sn_compliance_policy Record 152,published,Default Policy Description 152,user_18,True,85
+sn_compliance_control,CTRL1153,Sample sn_compliance_control Record 153,published,Control Description 153,user_24,False,17
+sn_grc_issue,IPT1154,Sample sn_grc_issue Record 154,in_progress,Issue Description 154,user_12,False,5
+sn_compliance_policy_exception,PER1155,Sample sn_compliance_policy_exception Record 155,review,Policy Exception Description 155,user_7,False,4
+sn_compliance_policy,POL1156,Sample sn_compliance_policy Record 156,in_progress,Default Policy Description 156,user_12,True,92
+sn_compliance_control,CTRL1157,Sample sn_compliance_control Record 157,review,Control Description 157,user_15,False,6
+sn_compliance_policy,POL1158,Sample sn_compliance_policy Record 158,in_progress,Default Policy Description 158,user_6,True,94
+sn_compliance_policy_exception,PER1159,Sample sn_compliance_policy_exception Record 159,monitor,Policy Exception Description 159,user_50,False,3
+sn_compliance_control,CTRL1160,Sample sn_compliance_control Record 160,published,Control Description 160,user_16,False,11
+sn_grc_issue,IPT1161,Sample sn_grc_issue Record 161,published,Issue Description 161,user_48,False,1
+sn_compliance_control,CTRL1162,Sample sn_compliance_control Record 162,monitor,Control Description 162,user_43,True,18
+sn_compliance_policy_exception,PER1163,Sample sn_compliance_policy_exception Record 163,published,Policy Exception Description 163,user_22,False,5
+sn_grc_issue,IPT1164,Sample sn_grc_issue Record 164,monitor,Issue Description 164,user_22,False,4
+sn_compliance_policy,POL1165,Sample sn_compliance_policy Record 165,monitor,Default Policy Description 165,user_50,False,66
+sn_compliance_policy,POL1166,Sample sn_compliance_policy Record 166,open,Default Policy Description 166,user_33,False,89
+sn_compliance_control,CTRL1167,Sample sn_compliance_control Record 167,monitor,Control Description 167,user_49,False,5
+sn_compliance_policy_exception,PER1168,Sample sn_compliance_policy_exception Record 168,monitor,Policy Exception Description 168,user_7,True,4
+sn_grc_issue,IPT1169,Sample sn_grc_issue Record 169,published,Issue Description 169,user_7,True,1
+sn_grc_issue,IPT1170,Sample sn_grc_issue Record 170,monitor,Issue Description 170,user_41,True,4
+sn_compliance_policy_exception,PER1171,Sample sn_compliance_policy_exception Record 171,in_progress,Policy Exception Description 171,user_9,True,5
+sn_grc_issue,IPT1172,Sample sn_grc_issue Record 172,published,Issue Description 172,user_32,False,4
+sn_grc_issue,IPT1173,Sample sn_grc_issue Record 173,open,Issue Description 173,user_44,True,4
+sn_compliance_policy_exception,PER1174,Sample sn_compliance_policy_exception Record 174,open,Policy Exception Description 174,user_1,False,2
+sn_compliance_control,CTRL1175,Sample sn_compliance_control Record 175,open,Control Description 175,user_30,False,7
+sn_compliance_policy,POL1176,Sample sn_compliance_policy Record 176,monitor,Default Policy Description 176,user_7,True,97
+sn_compliance_policy,POL1177,Sample sn_compliance_policy Record 177,open,Default Policy Description 177,user_27,True,77
+sn_compliance_control,CTRL1178,Sample sn_compliance_control Record 178,open,Control Description 178,user_21,True,14
+sn_compliance_policy,POL1179,Sample sn_compliance_policy Record 179,open,Default Policy Description 179,user_15,False,79
+sn_compliance_policy_exception,PER1180,Sample sn_compliance_policy_exception Record 180,open,Policy Exception Description 180,user_37,True,2
+sn_compliance_policy,POL1181,Sample sn_compliance_policy Record 181,published,Default Policy Description 181,user_9,False,76
+sn_compliance_control,CTRL1182,Sample sn_compliance_control Record 182,open,Control Description 182,user_38,False,15
+sn_compliance_policy_exception,PER1183,Sample sn_compliance_policy_exception Record 183,published,Policy Exception Description 183,user_10,True,5
+sn_grc_issue,IPT1184,Sample sn_grc_issue Record 184,open,Issue Description 184,user_42,True,4
+sn_compliance_policy_exception,PER1185,Sample sn_compliance_policy_exception Record 185,published,Policy Exception Description 185,user_15,True,3
+sn_compliance_policy,POL1186,Sample sn_compliance_policy Record 186,review,Default Policy Description 186,user_33,True,83
+sn_grc_issue,IPT1187,Sample sn_grc_issue Record 187,monitor,Issue Description 187,user_4,False,3
+sn_compliance_control,CTRL1188,Sample sn_compliance_control Record 188,review,Control Description 188,user_32,False,7
+sn_compliance_policy_exception,PER1189,Sample sn_compliance_policy_exception Record 189,monitor,Policy Exception Description 189,user_35,True,4
+sn_compliance_policy,POL1190,Sample sn_compliance_policy Record 190,monitor,Default Policy Description 190,user_30,True,99
+sn_compliance_control,CTRL1191,Sample sn_compliance_control Record 191,in_progress,Control Description 191,user_43,True,11
+sn_compliance_control,CTRL1192,Sample sn_compliance_control Record 192,open,Control Description 192,user_36,False,16
+sn_compliance_policy,POL1193,Sample sn_compliance_policy Record 193,published,Default Policy Description 193,user_43,True,77
+sn_grc_issue,IPT1194,Sample sn_grc_issue Record 194,in_progress,Issue Description 194,user_16,True,2
+sn_compliance_control,CTRL1195,Sample sn_compliance_control Record 195,open,Control Description 195,user_1,True,17
+sn_grc_issue,IPT1196,Sample sn_grc_issue Record 196,monitor,Issue Description 196,user_21,True,4
+sn_compliance_control,CTRL1197,Sample sn_compliance_control Record 197,open,Control Description 197,user_39,False,11
+sn_compliance_policy,POL1198,Sample sn_compliance_policy Record 198,review,Default Policy Description 198,user_32,False,83
+sn_grc_issue,IPT1199,Sample sn_grc_issue Record 199,monitor,Issue Description 199,user_25,True,5
+sn_compliance_control,CTRL1200,Sample sn_compliance_control Record 200,monitor,Control Description 200,user_2,True,5
+sn_grc_issue,IPT1201,Sample sn_grc_issue Record 201,in_progress,Issue Description 201,user_8,True,2
+sn_compliance_control,CTRL1202,Sample sn_compliance_control Record 202,published,Control Description 202,user_18,True,1
+sn_compliance_policy,POL1203,Sample sn_compliance_policy Record 203,in_progress,Default Policy Description 203,user_6,False,87
+sn_compliance_policy,POL1204,Sample sn_compliance_policy Record 204,published,Default Policy Description 204,user_3,False,97
+sn_compliance_control,CTRL1205,Sample sn_compliance_control Record 205,published,Control Description 205,user_47,False,15
+sn_grc_issue,IPT1206,Sample sn_grc_issue Record 206,monitor,Issue Description 206,user_7,True,3
+sn_compliance_policy,POL1207,Sample sn_compliance_policy Record 207,open,Default Policy Description 207,user_8,True,70
+sn_compliance_policy,POL1208,Sample sn_compliance_policy Record 208,published,Default Policy Description 208,user_49,True,77
+sn_compliance_control,CTRL1209,Sample sn_compliance_control Record 209,review,Control Description 209,user_45,False,9
+sn_grc_issue,IPT1210,Sample sn_grc_issue Record 210,review,Issue Description 210,user_15,True,5
+sn_grc_issue,IPT1211,Sample sn_grc_issue Record 211,published,Issue Description 211,user_36,False,3
+sn_grc_issue,IPT1212,Sample sn_grc_issue Record 212,in_progress,Issue Description 212,user_22,False,4
+sn_compliance_control,CTRL1213,Sample sn_compliance_control Record 213,review,Control Description 213,user_19,True,4
+sn_compliance_policy_exception,PER1214,Sample sn_compliance_policy_exception Record 214,published,Policy Exception Description 214,user_22,True,5
+sn_compliance_policy_exception,PER1215,Sample sn_compliance_policy_exception Record 215,published,Policy Exception Description 215,user_29,False,5
+sn_compliance_policy_exception,PER1216,Sample sn_compliance_policy_exception Record 216,open,Policy Exception Description 216,user_31,True,4
+sn_grc_issue,IPT1217,Sample sn_grc_issue Record 217,monitor,Issue Description 217,user_17,False,1
+sn_compliance_policy,POL1218,Sample sn_compliance_policy Record 218,open,Default Policy Description 218,user_25,False,76
+sn_grc_issue,IPT1219,Sample sn_grc_issue Record 219,review,Issue Description 219,user_14,True,4
+sn_compliance_control,CTRL1220,Sample sn_compliance_control Record 220,open,Control Description 220,user_20,False,3
+sn_compliance_control,CTRL1221,Sample sn_compliance_control Record 221,review,Control Description 221,user_31,True,2
+sn_compliance_policy_exception,PER1222,Sample sn_compliance_policy_exception Record 222,monitor,Policy Exception Description 222,user_34,True,1
+sn_compliance_policy,POL1223,Sample sn_compliance_policy Record 223,in_progress,Default Policy Description 223,user_43,False,97
+sn_grc_issue,IPT1224,Sample sn_grc_issue Record 224,monitor,Issue Description 224,user_44,True,1
+sn_compliance_policy_exception,PER1225,Sample sn_compliance_policy_exception Record 225,published,Policy Exception Description 225,user_10,False,2
+sn_compliance_policy_exception,PER1226,Sample sn_compliance_policy_exception Record 226,review,Policy Exception Description 226,user_26,True,5
+sn_compliance_policy,POL1227,Sample sn_compliance_policy Record 227,published,Default Policy Description 227,user_31,False,65
+sn_grc_issue,IPT1228,Sample sn_grc_issue Record 228,monitor,Issue Description 228,user_9,False,5
+sn_compliance_policy_exception,PER1229,Sample sn_compliance_policy_exception Record 229,open,Policy Exception Description 229,user_28,False,1
+sn_grc_issue,IPT1230,Sample sn_grc_issue Record 230,monitor,Issue Description 230,user_29,True,3
+sn_compliance_control,CTRL1231,Sample sn_compliance_control Record 231,open,Control Description 231,user_22,True,2
+sn_compliance_policy,POL1232,Sample sn_compliance_policy Record 232,monitor,Default Policy Description 232,user_19,False,85
+sn_compliance_policy,POL1233,Sample sn_compliance_policy Record 233,monitor,Default Policy Description 233,user_8,False,68
+sn_compliance_policy_exception,PER1234,Sample sn_compliance_policy_exception Record 234,monitor,Policy Exception Description 234,user_29,False,1
+sn_compliance_control,CTRL1235,Sample sn_compliance_control Record 235,review,Control Description 235,user_32,True,3
+sn_compliance_policy_exception,PER1236,Sample sn_compliance_policy_exception Record 236,review,Policy Exception Description 236,user_27,False,4
+sn_compliance_policy_exception,PER1237,Sample sn_compliance_policy_exception Record 237,monitor,Policy Exception Description 237,user_41,False,1
+sn_compliance_control,CTRL1238,Sample sn_compliance_control Record 238,published,Control Description 238,user_40,True,11
+sn_compliance_policy_exception,PER1239,Sample sn_compliance_policy_exception Record 239,monitor,Policy Exception Description 239,user_7,False,1
+sn_compliance_control,CTRL1240,Sample sn_compliance_control Record 240,review,Control Description 240,user_8,False,9
+sn_grc_issue,IPT1241,Sample sn_grc_issue Record 241,in_progress,Issue Description 241,user_28,False,3
+sn_grc_issue,IPT1242,Sample sn_grc_issue Record 242,published,Issue Description 242,user_40,False,1
+sn_compliance_policy,POL1243,Sample sn_compliance_policy Record 243,open,Default Policy Description 243,user_24,False,95
+sn_grc_issue,IPT1244,Sample sn_grc_issue Record 244,review,Issue Description 244,user_6,True,2
+sn_compliance_control,CTRL1245,Sample sn_compliance_control Record 245,in_progress,Control Description 245,user_50,False,17
+sn_compliance_control,CTRL1246,Sample sn_compliance_control Record 246,review,Control Description 246,user_38,False,20
+sn_compliance_control,CTRL1247,Sample sn_compliance_control Record 247,open,Control Description 247,user_33,True,4
+sn_compliance_policy,POL1248,Sample sn_compliance_policy Record 248,published,Default Policy Description 248,user_50,True,98
+sn_compliance_policy_exception,PER1249,Sample sn_compliance_policy_exception Record 249,review,Policy Exception Description 249,user_40,False,5
+sn_compliance_control,CTRL1250,Sample sn_compliance_control Record 250,open,Control Description 250,user_34,True,18
+sn_compliance_policy,POL1251,Sample sn_compliance_policy Record 251,review,Default Policy Description 251,user_42,False,87
+sn_grc_issue,IPT1252,Sample sn_grc_issue Record 252,in_progress,Issue Description 252,user_29,False,4
+sn_compliance_control,CTRL1253,Sample sn_compliance_control Record 253,review,Control Description 253,user_34,True,18
+sn_compliance_control,CTRL1254,Sample sn_compliance_control Record 254,published,Control Description 254,user_3,True,12
+sn_compliance_policy_exception,PER1255,Sample sn_compliance_policy_exception Record 255,published,Policy Exception Description 255,user_31,True,5
+sn_compliance_control,CTRL1256,Sample sn_compliance_control Record 256,open,Control Description 256,user_44,False,17
+sn_compliance_policy_exception,PER1257,Sample sn_compliance_policy_exception Record 257,review,Policy Exception Description 257,user_34,False,2
+sn_compliance_policy_exception,PER1258,Sample sn_compliance_policy_exception Record 258,review,Policy Exception Description 258,user_17,True,5
+sn_compliance_policy_exception,PER1259,Sample sn_compliance_policy_exception Record 259,review,Policy Exception Description 259,user_45,False,1
+sn_compliance_policy_exception,PER1260,Sample sn_compliance_policy_exception Record 260,published,Policy Exception Description 260,user_2,False,3
+sn_compliance_policy,POL1261,Sample sn_compliance_policy Record 261,published,Default Policy Description 261,user_9,True,69
+sn_compliance_policy,POL1262,Sample sn_compliance_policy Record 262,published,Default Policy Description 262,user_44,True,78
+sn_grc_issue,IPT1263,Sample sn_grc_issue Record 263,published,Issue Description 263,user_11,False,3
+sn_compliance_policy_exception,PER1264,Sample sn_compliance_policy_exception Record 264,published,Policy Exception Description 264,user_4,False,4
+sn_compliance_policy_exception,PER1265,Sample sn_compliance_policy_exception Record 265,published,Policy Exception Description 265,user_6,True,1
+sn_compliance_policy,POL1266,Sample sn_compliance_policy Record 266,review,Default Policy Description 266,user_1,True,61
+sn_compliance_control,CTRL1267,Sample sn_compliance_control Record 267,published,Control Description 267,user_50,True,11
+sn_compliance_control,CTRL1268,Sample sn_compliance_control Record 268,monitor,Control Description 268,user_36,False,2
+sn_grc_issue,IPT1269,Sample sn_grc_issue Record 269,in_progress,Issue Description 269,user_42,False,3
+sn_compliance_policy_exception,PER1270,Sample sn_compliance_policy_exception Record 270,open,Policy Exception Description 270,user_27,True,5
+sn_compliance_control,CTRL1271,Sample sn_compliance_control Record 271,published,Control Description 271,user_48,True,14
+sn_compliance_control,CTRL1272,Sample sn_compliance_control Record 272,monitor,Control Description 272,user_25,False,15
+sn_compliance_policy_exception,PER1273,Sample sn_compliance_policy_exception Record 273,in_progress,Policy Exception Description 273,user_32,False,4
+sn_compliance_control,CTRL1274,Sample sn_compliance_control Record 274,open,Control Description 274,user_30,True,13
+sn_compliance_control,CTRL1275,Sample sn_compliance_control Record 275,review,Control Description 275,user_26,True,18
+sn_compliance_control,CTRL1276,Sample sn_compliance_control Record 276,monitor,Control Description 276,user_2,False,6
+sn_grc_issue,IPT1277,Sample sn_grc_issue Record 277,monitor,Issue Description 277,user_3,False,2
+sn_compliance_policy_exception,PER1278,Sample sn_compliance_policy_exception Record 278,in_progress,Policy Exception Description 278,user_21,True,1
+sn_compliance_control,CTRL1279,Sample sn_compliance_control Record 279,open,Control Description 279,user_45,True,12
+sn_compliance_policy_exception,PER1280,Sample sn_compliance_policy_exception Record 280,review,Policy Exception Description 280,user_22,False,2
+sn_grc_issue,IPT1281,Sample sn_grc_issue Record 281,review,Issue Description 281,user_44,False,5
+sn_compliance_control,CTRL1282,Sample sn_compliance_control Record 282,in_progress,Control Description 282,user_44,False,4
+sn_compliance_control,CTRL1283,Sample sn_compliance_control Record 283,published,Control Description 283,user_32,False,13
+sn_compliance_policy,POL1284,Sample sn_compliance_policy Record 284,published,Default Policy Description 284,user_30,False,64
+sn_compliance_policy,POL1285,Sample sn_compliance_policy Record 285,monitor,Default Policy Description 285,user_48,False,99
+sn_compliance_control,CTRL1286,Sample sn_compliance_control Record 286,review,Control Description 286,user_38,True,18
+sn_compliance_policy_exception,PER1287,Sample sn_compliance_policy_exception Record 287,open,Policy Exception Description 287,user_11,True,1
+sn_compliance_policy,POL1288,Sample sn_compliance_policy Record 288,review,Default Policy Description 288,user_40,True,85
+sn_grc_issue,IPT1289,Sample sn_grc_issue Record 289,monitor,Issue Description 289,user_16,True,2
+sn_grc_issue,IPT1290,Sample sn_grc_issue Record 290,open,Issue Description 290,user_15,True,2
+sn_compliance_policy_exception,PER1291,Sample sn_compliance_policy_exception Record 291,monitor,Policy Exception Description 291,user_2,True,2
+sn_grc_issue,IPT1292,Sample sn_grc_issue Record 292,review,Issue Description 292,user_38,False,1
+sn_compliance_policy,POL1293,Sample sn_compliance_policy Record 293,published,Default Policy Description 293,user_48,True,73
+sn_compliance_policy,POL1294,Sample sn_compliance_policy Record 294,in_progress,Default Policy Description 294,user_8,False,66
+sn_compliance_control,CTRL1295,Sample sn_compliance_control Record 295,monitor,Control Description 295,user_16,False,11
+sn_grc_issue,IPT1296,Sample sn_grc_issue Record 296,open,Issue Description 296,user_43,True,3
+sn_grc_issue,IPT1297,Sample sn_grc_issue Record 297,review,Issue Description 297,user_48,False,5
+sn_compliance_control,CTRL1298,Sample sn_compliance_control Record 298,open,Control Description 298,user_6,True,12
+sn_compliance_policy_exception,PER1299,Sample sn_compliance_policy_exception Record 299,open,Policy Exception Description 299,user_10,False,2
+sn_compliance_control,CTRL1300,Sample sn_compliance_control Record 300,monitor,Control Description 300,user_36,False,18
+sn_compliance_control,CTRL1301,Sample sn_compliance_control Record 301,monitor,Control Description 301,user_36,False,1
+sn_compliance_control,CTRL1302,Sample sn_compliance_control Record 302,in_progress,Control Description 302,user_19,False,4
+sn_grc_issue,IPT1303,Sample sn_grc_issue Record 303,published,Issue Description 303,user_35,True,1
+sn_compliance_policy,POL1304,Sample sn_compliance_policy Record 304,in_progress,Default Policy Description 304,user_36,True,82
+sn_compliance_policy_exception,PER1305,Sample sn_compliance_policy_exception Record 305,in_progress,Policy Exception Description 305,user_22,True,1
+sn_compliance_policy,POL1306,Sample sn_compliance_policy Record 306,in_progress,Default Policy Description 306,user_41,True,70
+sn_compliance_policy_exception,PER1307,Sample sn_compliance_policy_exception Record 307,monitor,Policy Exception Description 307,user_47,True,2
+sn_compliance_policy,POL1308,Sample sn_compliance_policy Record 308,open,Default Policy Description 308,user_25,False,86
+sn_compliance_policy_exception,PER1309,Sample sn_compliance_policy_exception Record 309,in_progress,Policy Exception Description 309,user_28,False,2
+sn_compliance_control,CTRL1310,Sample sn_compliance_control Record 310,monitor,Control Description 310,user_50,False,16
+sn_compliance_control,CTRL1311,Sample sn_compliance_control Record 311,published,Control Description 311,user_17,True,20
+sn_compliance_policy,POL1312,Sample sn_compliance_policy Record 312,monitor,Default Policy Description 312,user_14,True,62
+sn_compliance_policy_exception,PER1313,Sample sn_compliance_policy_exception Record 313,published,Policy Exception Description 313,user_28,True,5
+sn_compliance_policy,POL1314,Sample sn_compliance_policy Record 314,review,Default Policy Description 314,user_31,False,86
+sn_compliance_policy,POL1315,Sample sn_compliance_policy Record 315,open,Default Policy Description 315,user_43,True,73
+sn_compliance_policy_exception,PER1316,Sample sn_compliance_policy_exception Record 316,published,Policy Exception Description 316,user_41,False,1
+sn_compliance_control,CTRL1317,Sample sn_compliance_control Record 317,published,Control Description 317,user_49,False,11
+sn_compliance_policy,POL1318,Sample sn_compliance_policy Record 318,published,Default Policy Description 318,user_40,True,70
+sn_compliance_policy_exception,PER1319,Sample sn_compliance_policy_exception Record 319,in_progress,Policy Exception Description 319,user_47,False,5
+sn_grc_issue,IPT1320,Sample sn_grc_issue Record 320,monitor,Issue Description 320,user_39,False,1
+sn_compliance_policy_exception,PER1321,Sample sn_compliance_policy_exception Record 321,published,Policy Exception Description 321,user_36,True,5
+sn_grc_issue,IPT1322,Sample sn_grc_issue Record 322,published,Issue Description 322,user_33,True,2
+sn_compliance_policy_exception,PER1323,Sample sn_compliance_policy_exception Record 323,review,Policy Exception Description 323,user_2,False,2
+sn_grc_issue,IPT1324,Sample sn_grc_issue Record 324,monitor,Issue Description 324,user_46,True,5
+sn_grc_issue,IPT1325,Sample sn_grc_issue Record 325,review,Issue Description 325,user_27,True,4
+sn_compliance_policy_exception,PER1326,Sample sn_compliance_policy_exception Record 326,in_progress,Policy Exception Description 326,user_2,True,5
+sn_compliance_policy_exception,PER1327,Sample sn_compliance_policy_exception Record 327,review,Policy Exception Description 327,user_30,True,5
+sn_compliance_policy_exception,PER1328,Sample sn_compliance_policy_exception Record 328,in_progress,Policy Exception Description 328,user_41,True,3
+sn_compliance_policy_exception,PER1329,Sample sn_compliance_policy_exception Record 329,open,Policy Exception Description 329,user_20,True,3
+sn_compliance_policy_exception,PER1330,Sample sn_compliance_policy_exception Record 330,monitor,Policy Exception Description 330,user_45,True,3
+sn_compliance_policy,POL1331,Sample sn_compliance_policy Record 331,in_progress,Default Policy Description 331,user_48,True,79
+sn_compliance_control,CTRL1332,Sample sn_compliance_control Record 332,published,Control Description 332,user_30,True,12
+sn_compliance_policy_exception,PER1333,Sample sn_compliance_policy_exception Record 333,monitor,Policy Exception Description 333,user_5,False,5
+sn_compliance_control,CTRL1334,Sample sn_compliance_control Record 334,in_progress,Control Description 334,user_24,True,5
+sn_compliance_policy_exception,PER1335,Sample sn_compliance_policy_exception Record 335,open,Policy Exception Description 335,user_36,True,1
+sn_grc_issue,IPT1336,Sample sn_grc_issue Record 336,published,Issue Description 336,user_48,False,3
+sn_grc_issue,IPT1337,Sample sn_grc_issue Record 337,review,Issue Description 337,user_26,True,3
+sn_compliance_control,CTRL1338,Sample sn_compliance_control Record 338,open,Control Description 338,user_27,False,16
+sn_compliance_policy,POL1339,Sample sn_compliance_policy Record 339,published,Default Policy Description 339,user_36,False,94
+sn_grc_issue,IPT1340,Sample sn_grc_issue Record 340,review,Issue Description 340,user_12,True,4
+sn_compliance_policy_exception,PER1341,Sample sn_compliance_policy_exception Record 341,published,Policy Exception Description 341,user_48,True,2
+sn_compliance_policy,POL1342,Sample sn_compliance_policy Record 342,monitor,Default Policy Description 342,user_2,True,97
+sn_compliance_control,CTRL1343,Sample sn_compliance_control Record 343,published,Control Description 343,user_4,False,3
+sn_compliance_control,CTRL1344,Sample sn_compliance_control Record 344,review,Control Description 344,user_20,True,15
+sn_grc_issue,IPT1345,Sample sn_grc_issue Record 345,review,Issue Description 345,user_43,True,1
+sn_compliance_control,CTRL1346,Sample sn_compliance_control Record 346,review,Control Description 346,user_8,False,10
+sn_grc_issue,IPT1347,Sample sn_grc_issue Record 347,in_progress,Issue Description 347,user_36,True,3
+sn_compliance_policy,POL1348,Sample sn_compliance_policy Record 348,review,Default Policy Description 348,user_18,False,92
+sn_grc_issue,IPT1349,Sample sn_grc_issue Record 349,review,Issue Description 349,user_13,True,2
+sn_compliance_policy,POL1350,Sample sn_compliance_policy Record 350,open,Default Policy Description 350,user_22,True,97
+sn_compliance_policy,POL1351,Sample sn_compliance_policy Record 351,open,Default Policy Description 351,user_41,True,99
+sn_compliance_control,CTRL1352,Sample sn_compliance_control Record 352,in_progress,Control Description 352,user_47,True,12
+sn_compliance_policy_exception,PER1353,Sample sn_compliance_policy_exception Record 353,in_progress,Policy Exception Description 353,user_33,False,3
+sn_compliance_control,CTRL1354,Sample sn_compliance_control Record 354,published,Control Description 354,user_29,True,3
+sn_compliance_policy_exception,PER1355,Sample sn_compliance_policy_exception Record 355,open,Policy Exception Description 355,user_37,False,3
+sn_compliance_policy,POL1356,Sample sn_compliance_policy Record 356,published,Default Policy Description 356,user_3,True,95
+sn_compliance_control,CTRL1357,Sample sn_compliance_control Record 357,open,Control Description 357,user_1,True,11
+sn_compliance_control,CTRL1358,Sample sn_compliance_control Record 358,published,Control Description 358,user_15,False,6
+sn_compliance_control,CTRL1359,Sample sn_compliance_control Record 359,published,Control Description 359,user_7,True,13
+sn_grc_issue,IPT1360,Sample sn_grc_issue Record 360,open,Issue Description 360,user_36,False,5
+sn_compliance_policy,POL1361,Sample sn_compliance_policy Record 361,review,Default Policy Description 361,user_37,True,63
+sn_grc_issue,IPT1362,Sample sn_grc_issue Record 362,published,Issue Description 362,user_10,False,4
+sn_compliance_policy_exception,PER1363,Sample sn_compliance_policy_exception Record 363,monitor,Policy Exception Description 363,user_24,True,1
+sn_compliance_control,CTRL1364,Sample sn_compliance_control Record 364,published,Control Description 364,user_43,False,6
+sn_compliance_policy_exception,PER1365,Sample sn_compliance_policy_exception Record 365,open,Policy Exception Description 365,user_32,True,1
+sn_grc_issue,IPT1366,Sample sn_grc_issue Record 366,monitor,Issue Description 366,user_48,False,2
+sn_grc_issue,IPT1367,Sample sn_grc_issue Record 367,in_progress,Issue Description 367,user_47,True,2
+sn_compliance_policy,POL1368,Sample sn_compliance_policy Record 368,in_progress,Default Policy Description 368,user_46,True,100
+sn_compliance_policy_exception,PER1369,Sample sn_compliance_policy_exception Record 369,published,Policy Exception Description 369,user_32,False,3
+sn_grc_issue,IPT1370,Sample sn_grc_issue Record 370,review,Issue Description 370,user_24,False,3
+sn_compliance_control,CTRL1371,Sample sn_compliance_control Record 371,review,Control Description 371,user_48,False,8
+sn_compliance_policy,POL1372,Sample sn_compliance_policy Record 372,published,Default Policy Description 372,user_50,True,90
+sn_compliance_policy,POL1373,Sample sn_compliance_policy Record 373,published,Default Policy Description 373,user_21,False,72
+sn_compliance_policy_exception,PER1374,Sample sn_compliance_policy_exception Record 374,open,Policy Exception Description 374,user_15,False,3
+sn_compliance_policy,POL1375,Sample sn_compliance_policy Record 375,in_progress,Default Policy Description 375,user_46,False,94
+sn_grc_issue,IPT1376,Sample sn_grc_issue Record 376,review,Issue Description 376,user_18,True,5
+sn_compliance_control,CTRL1377,Sample sn_compliance_control Record 377,monitor,Control Description 377,user_5,True,9
+sn_compliance_policy,POL1378,Sample sn_compliance_policy Record 378,review,Default Policy Description 378,user_24,True,80
+sn_compliance_control,CTRL1379,Sample sn_compliance_control Record 379,in_progress,Control Description 379,user_28,False,5
+sn_compliance_policy_exception,PER1380,Sample sn_compliance_policy_exception Record 380,open,Policy Exception Description 380,user_42,False,4
+sn_compliance_policy_exception,PER1381,Sample sn_compliance_policy_exception Record 381,review,Policy Exception Description 381,user_47,False,3
+sn_compliance_control,CTRL1382,Sample sn_compliance_control Record 382,open,Control Description 382,user_21,False,14
+sn_compliance_policy,POL1383,Sample sn_compliance_policy Record 383,open,Default Policy Description 383,user_43,False,96
+sn_compliance_control,CTRL1384,Sample sn_compliance_control Record 384,open,Control Description 384,user_4,False,8
+sn_compliance_policy,POL1385,Sample sn_compliance_policy Record 385,review,Default Policy Description 385,user_12,False,67
+sn_compliance_control,CTRL1386,Sample sn_compliance_control Record 386,open,Control Description 386,user_25,True,1
+sn_compliance_policy,POL1387,Sample sn_compliance_policy Record 387,open,Default Policy Description 387,user_35,False,73
+sn_compliance_policy_exception,PER1388,Sample sn_compliance_policy_exception Record 388,published,Policy Exception Description 388,user_17,True,1
+sn_compliance_policy_exception,PER1389,Sample sn_compliance_policy_exception Record 389,review,Policy Exception Description 389,user_50,False,3
+sn_compliance_control,CTRL1390,Sample sn_compliance_control Record 390,review,Control Description 390,user_43,True,18
+sn_compliance_control,CTRL1391,Sample sn_compliance_control Record 391,open,Control Description 391,user_8,False,5
+sn_grc_issue,IPT1392,Sample sn_grc_issue Record 392,in_progress,Issue Description 392,user_32,False,3
+sn_compliance_policy_exception,PER1393,Sample sn_compliance_policy_exception Record 393,review,Policy Exception Description 393,user_7,False,5
+sn_compliance_policy,POL1394,Sample sn_compliance_policy Record 394,in_progress,Default Policy Description 394,user_36,False,96
+sn_compliance_control,CTRL1395,Sample sn_compliance_control Record 395,published,Control Description 395,user_22,True,17
+sn_compliance_policy_exception,PER1396,Sample sn_compliance_policy_exception Record 396,review,Policy Exception Description 396,user_28,True,5
+sn_compliance_policy,POL1397,Sample sn_compliance_policy Record 397,open,Default Policy Description 397,user_8,False,74
+sn_compliance_control,CTRL1398,Sample sn_compliance_control Record 398,monitor,Control Description 398,user_39,False,20
+sn_compliance_policy,POL1399,Sample sn_compliance_policy Record 399,published,Default Policy Description 399,user_5,False,84
+sn_compliance_policy,POL1400,Sample sn_compliance_policy Record 400,review,Default Policy Description 400,user_29,True,94
+sn_compliance_policy_exception,PER1401,Sample sn_compliance_policy_exception Record 401,published,Policy Exception Description 401,user_13,False,2
+sn_grc_issue,IPT1402,Sample sn_grc_issue Record 402,review,Issue Description 402,user_25,False,5
+sn_compliance_policy_exception,PER1403,Sample sn_compliance_policy_exception Record 403,in_progress,Policy Exception Description 403,user_4,True,5
+sn_compliance_policy,POL1404,Sample sn_compliance_policy Record 404,review,Default Policy Description 404,user_30,False,93
+sn_compliance_control,CTRL1405,Sample sn_compliance_control Record 405,published,Control Description 405,user_49,True,9
+sn_compliance_control,CTRL1406,Sample sn_compliance_control Record 406,in_progress,Control Description 406,user_44,False,15
+sn_compliance_control,CTRL1407,Sample sn_compliance_control Record 407,review,Control Description 407,user_47,False,20
+sn_compliance_control,CTRL1408,Sample sn_compliance_control Record 408,monitor,Control Description 408,user_12,True,20
+sn_compliance_policy,POL1409,Sample sn_compliance_policy Record 409,in_progress,Default Policy Description 409,user_16,True,85
+sn_compliance_policy_exception,PER1410,Sample sn_compliance_policy_exception Record 410,published,Policy Exception Description 410,user_39,True,1
+sn_compliance_control,CTRL1411,Sample sn_compliance_control Record 411,published,Control Description 411,user_6,True,8
+sn_compliance_control,CTRL1412,Sample sn_compliance_control Record 412,monitor,Control Description 412,user_13,False,16
+sn_compliance_policy_exception,PER1413,Sample sn_compliance_policy_exception Record 413,in_progress,Policy Exception Description 413,user_4,False,4
+sn_compliance_policy,POL1414,Sample sn_compliance_policy Record 414,monitor,Default Policy Description 414,user_48,True,87
+sn_compliance_control,CTRL1415,Sample sn_compliance_control Record 415,monitor,Control Description 415,user_4,True,2
+sn_compliance_policy,POL1416,Sample sn_compliance_policy Record 416,published,Default Policy Description 416,user_36,False,83
+sn_compliance_policy_exception,PER1417,Sample sn_compliance_policy_exception Record 417,review,Policy Exception Description 417,user_17,True,2
+sn_compliance_control,CTRL1418,Sample sn_compliance_control Record 418,open,Control Description 418,user_29,False,15
+sn_compliance_control,CTRL1419,Sample sn_compliance_control Record 419,published,Control Description 419,user_30,True,3
+sn_compliance_policy,POL1420,Sample sn_compliance_policy Record 420,open,Default Policy Description 420,user_13,True,88
+sn_grc_issue,IPT1421,Sample sn_grc_issue Record 421,in_progress,Issue Description 421,user_44,False,5
+sn_compliance_policy,POL1422,Sample sn_compliance_policy Record 422,monitor,Default Policy Description 422,user_35,False,74
+sn_grc_issue,IPT1423,Sample sn_grc_issue Record 423,published,Issue Description 423,user_34,True,2
+sn_compliance_policy_exception,PER1424,Sample sn_compliance_policy_exception Record 424,review,Policy Exception Description 424,user_25,True,2
+sn_compliance_policy,POL1425,Sample sn_compliance_policy Record 425,open,Default Policy Description 425,user_12,True,73
+sn_compliance_control,CTRL1426,Sample sn_compliance_control Record 426,in_progress,Control Description 426,user_22,False,1
+sn_grc_issue,IPT1427,Sample sn_grc_issue Record 427,monitor,Issue Description 427,user_33,False,3
+sn_compliance_policy,POL1428,Sample sn_compliance_policy Record 428,in_progress,Default Policy Description 428,user_31,False,84
+sn_compliance_policy,POL1429,Sample sn_compliance_policy Record 429,published,Default Policy Description 429,user_29,True,89
+sn_compliance_policy,POL1430,Sample sn_compliance_policy Record 430,in_progress,Default Policy Description 430,user_48,True,91
+sn_grc_issue,IPT1431,Sample sn_grc_issue Record 431,review,Issue Description 431,user_5,False,3
+sn_compliance_policy,POL1432,Sample sn_compliance_policy Record 432,review,Default Policy Description 432,user_10,False,98
+sn_compliance_policy_exception,PER1433,Sample sn_compliance_policy_exception Record 433,monitor,Policy Exception Description 433,user_45,True,4
+sn_compliance_control,CTRL1434,Sample sn_compliance_control Record 434,monitor,Control Description 434,user_50,True,17
+sn_grc_issue,IPT1435,Sample sn_grc_issue Record 435,review,Issue Description 435,user_45,True,5
+sn_compliance_policy,POL1436,Sample sn_compliance_policy Record 436,review,Default Policy Description 436,user_19,False,98
+sn_compliance_control,CTRL1437,Sample sn_compliance_control Record 437,monitor,Control Description 437,user_39,False,7
+sn_compliance_policy_exception,PER1438,Sample sn_compliance_policy_exception Record 438,open,Policy Exception Description 438,user_20,False,5
+sn_grc_issue,IPT1439,Sample sn_grc_issue Record 439,monitor,Issue Description 439,user_44,False,3
+sn_grc_issue,IPT1440,Sample sn_grc_issue Record 440,published,Issue Description 440,user_11,False,1
+sn_grc_issue,IPT1441,Sample sn_grc_issue Record 441,open,Issue Description 441,user_38,False,2
+sn_grc_issue,IPT1442,Sample sn_grc_issue Record 442,in_progress,Issue Description 442,user_21,False,3
+sn_grc_issue,IPT1443,Sample sn_grc_issue Record 443,in_progress,Issue Description 443,user_20,True,3
+sn_compliance_policy,POL1444,Sample sn_compliance_policy Record 444,published,Default Policy Description 444,user_45,True,86
+sn_compliance_policy_exception,PER1445,Sample sn_compliance_policy_exception Record 445,monitor,Policy Exception Description 445,user_15,False,1
+sn_compliance_control,CTRL1446,Sample sn_compliance_control Record 446,open,Control Description 446,user_41,True,5
+sn_compliance_policy,POL1447,Sample sn_compliance_policy Record 447,in_progress,Default Policy Description 447,user_45,True,74
+sn_grc_issue,IPT1448,Sample sn_grc_issue Record 448,monitor,Issue Description 448,user_42,True,2
+sn_compliance_policy_exception,PER1449,Sample sn_compliance_policy_exception Record 449,open,Policy Exception Description 449,user_33,False,4
+sn_compliance_policy,POL1450,Sample sn_compliance_policy Record 450,open,Default Policy Description 450,user_32,False,63
+sn_grc_issue,IPT1451,Sample sn_grc_issue Record 451,in_progress,Issue Description 451,user_22,True,4
+sn_grc_issue,IPT1452,Sample sn_grc_issue Record 452,published,Issue Description 452,user_9,True,5
+sn_grc_issue,IPT1453,Sample sn_grc_issue Record 453,review,Issue Description 453,user_29,False,5
+sn_compliance_policy_exception,PER1454,Sample sn_compliance_policy_exception Record 454,published,Policy Exception Description 454,user_5,False,3
+sn_grc_issue,IPT1455,Sample sn_grc_issue Record 455,review,Issue Description 455,user_28,False,1
+sn_compliance_control,CTRL1456,Sample sn_compliance_control Record 456,published,Control Description 456,user_29,False,19
+sn_compliance_control,CTRL1457,Sample sn_compliance_control Record 457,in_progress,Control Description 457,user_41,False,5
+sn_compliance_control,CTRL1458,Sample sn_compliance_control Record 458,review,Control Description 458,user_17,False,5
+sn_compliance_policy_exception,PER1459,Sample sn_compliance_policy_exception Record 459,monitor,Policy Exception Description 459,user_8,True,5
+sn_compliance_policy_exception,PER1460,Sample sn_compliance_policy_exception Record 460,review,Policy Exception Description 460,user_31,True,3
+sn_compliance_control,CTRL1461,Sample sn_compliance_control Record 461,published,Control Description 461,user_5,False,10
+sn_compliance_policy,POL1462,Sample sn_compliance_policy Record 462,monitor,Default Policy Description 462,user_2,False,68
+sn_grc_issue,IPT1463,Sample sn_grc_issue Record 463,review,Issue Description 463,user_35,True,1
+sn_grc_issue,IPT1464,Sample sn_grc_issue Record 464,in_progress,Issue Description 464,user_8,False,3
+sn_compliance_policy,POL1465,Sample sn_compliance_policy Record 465,review,Default Policy Description 465,user_19,True,85
+sn_compliance_policy_exception,PER1466,Sample sn_compliance_policy_exception Record 466,published,Policy Exception Description 466,user_18,True,5
+sn_compliance_policy_exception,PER1467,Sample sn_compliance_policy_exception Record 467,open,Policy Exception Description 467,user_15,True,1
+sn_compliance_policy,POL1468,Sample sn_compliance_policy Record 468,in_progress,Default Policy Description 468,user_7,False,61
+sn_grc_issue,IPT1469,Sample sn_grc_issue Record 469,monitor,Issue Description 469,user_35,True,4
+sn_grc_issue,IPT1470,Sample sn_grc_issue Record 470,monitor,Issue Description 470,user_29,False,2
+sn_grc_issue,IPT1471,Sample sn_grc_issue Record 471,review,Issue Description 471,user_31,False,1
+sn_compliance_control,CTRL1472,Sample sn_compliance_control Record 472,open,Control Description 472,user_35,False,12
+sn_grc_issue,IPT1473,Sample sn_grc_issue Record 473,monitor,Issue Description 473,user_9,False,5
+sn_compliance_policy,POL1474,Sample sn_compliance_policy Record 474,published,Default Policy Description 474,user_23,True,87
+sn_compliance_policy,POL1475,Sample sn_compliance_policy Record 475,in_progress,Default Policy Description 475,user_33,True,96
+sn_compliance_policy_exception,PER1476,Sample sn_compliance_policy_exception Record 476,in_progress,Policy Exception Description 476,user_47,True,4
+sn_compliance_policy,POL1477,Sample sn_compliance_policy Record 477,monitor,Default Policy Description 477,user_16,True,85
+sn_grc_issue,IPT1478,Sample sn_grc_issue Record 478,open,Issue Description 478,user_50,True,2
+sn_grc_issue,IPT1479,Sample sn_grc_issue Record 479,monitor,Issue Description 479,user_21,True,1
+sn_compliance_policy_exception,PER1480,Sample sn_compliance_policy_exception Record 480,published,Policy Exception Description 480,user_37,True,3
+sn_compliance_policy,POL1481,Sample sn_compliance_policy Record 481,open,Default Policy Description 481,user_42,True,75
+sn_compliance_control,CTRL1482,Sample sn_compliance_control Record 482,published,Control Description 482,user_41,True,18
+sn_grc_issue,IPT1483,Sample sn_grc_issue Record 483,monitor,Issue Description 483,user_8,True,2
+sn_compliance_policy,POL1484,Sample sn_compliance_policy Record 484,monitor,Default Policy Description 484,user_23,True,94
+sn_compliance_policy,POL1485,Sample sn_compliance_policy Record 485,open,Default Policy Description 485,user_37,True,82
+sn_grc_issue,IPT1486,Sample sn_grc_issue Record 486,review,Issue Description 486,user_14,False,1
+sn_grc_issue,IPT1487,Sample sn_grc_issue Record 487,monitor,Issue Description 487,user_16,False,5
+sn_grc_issue,IPT1488,Sample sn_grc_issue Record 488,published,Issue Description 488,user_20,False,4
+sn_compliance_policy,POL1489,Sample sn_compliance_policy Record 489,open,Default Policy Description 489,user_29,True,87
+sn_grc_issue,IPT1490,Sample sn_grc_issue Record 490,monitor,Issue Description 490,user_36,False,3
+sn_compliance_policy,POL1491,Sample sn_compliance_policy Record 491,review,Default Policy Description 491,user_49,False,66
+sn_compliance_control,CTRL1492,Sample sn_compliance_control Record 492,review,Control Description 492,user_7,False,18
+sn_compliance_policy_exception,PER1493,Sample sn_compliance_policy_exception Record 493,review,Policy Exception Description 493,user_2,True,3
+sn_compliance_control,CTRL1494,Sample sn_compliance_control Record 494,review,Control Description 494,user_11,False,15
+sn_compliance_policy_exception,PER1495,Sample sn_compliance_policy_exception Record 495,review,Policy Exception Description 495,user_26,True,3
+sn_grc_issue,IPT1496,Sample sn_grc_issue Record 496,open,Issue Description 496,user_3,True,2
+sn_compliance_policy,POL1497,Sample sn_compliance_policy Record 497,review,Default Policy Description 497,user_17,True,63
+sn_compliance_policy_exception,PER1498,Sample sn_compliance_policy_exception Record 498,published,Policy Exception Description 498,user_31,True,2
+sn_grc_issue,IPT1499,Sample sn_grc_issue Record 499,monitor,Issue Description 499,user_17,True,1

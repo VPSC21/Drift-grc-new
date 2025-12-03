@@ -1,0 +1,13 @@
+POST http://127.0.0.1:8000/analyze
+Content-Type: application/json
+
+{
+  "table": "sn_compliance_control",
+  "number": "CTRL1234",
+  "name": "Test control",
+  "state": "monitor",
+  "description": "Sample control for drift testing",
+  "owner": "user_5",
+  "active": true,
+  "score_or_priority": 200
+}
